@@ -1,16 +1,35 @@
-# React + Vite
+# Personal Project Showcase App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Single Page Application (SPA) built with React. This platform allows a creative agency to showcase their portfolio, dynamically add new work, and filter projects in real-time.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dynamic Project Display**: View a list of current projects with titles and descriptions.
+- **Project Creation**: A dedicated form to add new projects to the portfolio instantly.
+- **Search & Filter**: A real-time search bar that filters the project list as you type.
+- **Responsive Design**: A clean UI inspired by the project mock-up, optimized for mobile, tablet, and desktop views.
 
-## React Compiler
+## Setup and Usage Instructions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Clone the Repository**:
+```bash
+   git clone <your-repository-url>
+   cd react-portfolio-platform
+```
 
-## Expanding the ESLint configuration
+2. **Install Dependencies**:
+```bash
+   npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. **Run the Development Server**:
+```bash
+npm run dev
+```
+
+Open http://localhost:5173 (or the port specified in your terminal) to view it in your browser.
+
+4. **Build for Production**:
+```Bash
+npm run build
+```
